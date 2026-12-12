@@ -4,6 +4,17 @@ Pace background jobs against a weekly quota. The governor reads a usage snapshot
 
 Python 3.9+ · Standard library only · [MIT](LICENSE)
 
+
+![Capacity Governor — pace weekly AI quota smoothly across the cycle](docs/images/capacity-governor-hero.jpg)
+
+## Visual Walkthrough
+
+| Polling without burn | Pacing modes | Closed-loop governor |
+|---|---|---|
+| ![Zero-AI polling loop](docs/images/capacity-governor-polling.jpg) | ![Conservative, steady, and harvest modes](docs/images/capacity-governor-modes.jpg) | ![End-to-end capacity governor loop](docs/images/capacity-governor-loop.jpg) |
+
+*Part of the CyberFreedom agent-ops stack alongside [switchboard](https://github.com/LachieFREEDOM/switchboard), [contracts](https://github.com/LachieFREEDOM/contracts), and [pulse](https://github.com/LachieFREEDOM/pulse).*
+
 ## Quickstart
 
 Try a pool with 48 hours left and 40% used. This example creates a fresh snapshot each time you run it.
