@@ -15,7 +15,7 @@ Python 3.9+ · Standard library only · [MIT](LICENSE)
 |---|---|---|
 | ![Zero-AI polling loop](docs/images/capacity-governor-polling.jpg) | ![Conservative, steady, and harvest modes](docs/images/capacity-governor-modes.jpg) | ![End-to-end capacity governor loop](docs/images/capacity-governor-loop.jpg) |
 
-*Part of the CyberFreedom agent-ops stack alongside [switchboard](https://github.com/LachieFREEDOM/switchboard), [contracts](https://github.com/LachieFREEDOM/contracts), [pulse](https://github.com/LachieFREEDOM/pulse), and [sprint](https://github.com/LachieFREEDOM/sprint).*
+*Part of the CyberFreedom agent-ops stack alongside [switchboard](https://github.com/LachieFREEDOM/switchboard), [contracts](https://github.com/LachieFREEDOM/contracts), [pulse](https://github.com/LachieFREEDOM/pulse), [sprint](https://github.com/LachieFREEDOM/sprint), and [skills](https://github.com/LachieFREEDOM/skills).*
 
 ## Quickstart
 
