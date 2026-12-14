@@ -2,6 +2,8 @@
 
 Pace background jobs against a weekly quota. The governor reads a usage snapshot, compares consumption with time elapsed, and recommends **0 to 5 concurrent jobs**. Run it from cron every 15–30 minutes. It makes no model calls or network requests itself.
 
+Built for my Grok Bot agent fleet, where I run it (author-reported; the fleet is private and not in this repo). Author: **LachieFREEDOM** · [cyberfreedom.org](https://cyberfreedom.org) · License: MIT
+
 Python 3.9+ · Standard library only · [MIT](LICENSE)
 
 
